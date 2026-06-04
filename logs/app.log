@@ -1,0 +1,80 @@
+{"timestamp": "2026-06-03T14:08:52.277644", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:08:53.998926", "level": "INFO", "logger": "app", "message": "HTTP Request", "method": "GET", "url": "http://127.0.0.1:8000/", "status_code": 404, "duration_ms": 0.31}
+{"timestamp": "2026-06-03T14:09:00.264108", "level": "INFO", "logger": "app", "message": "HTTP Request", "method": "GET", "url": "http://127.0.0.1:8000/docs", "status_code": 200, "duration_ms": 0.22}
+{"timestamp": "2026-06-03T14:09:00.504062", "level": "INFO", "logger": "app", "message": "HTTP Request", "method": "GET", "url": "http://127.0.0.1:8000/openapi.json", "status_code": 200, "duration_ms": 5.37}
+{"timestamp": "2026-06-03T14:13:51.570870", "level": "INFO", "logger": "app", "message": "HTTP Request", "method": "GET", "url": "http://127.0.0.1:8000/docs", "status_code": 200, "duration_ms": 0.48}
+{"timestamp": "2026-06-03T14:13:51.821706", "level": "INFO", "logger": "app", "message": "HTTP Request", "method": "GET", "url": "http://127.0.0.1:8000/openapi.json", "status_code": 200, "duration_ms": 0.48}
+{"timestamp": "2026-06-03T14:14:37.692841", "level": "INFO", "logger": "app", "message": "User created: alice"}
+{"timestamp": "2026-06-03T14:14:37.693676", "level": "INFO", "logger": "app", "message": "HTTP Request", "method": "POST", "url": "http://127.0.0.1:8000/users", "status_code": 200, "duration_ms": 4.38}
+{"timestamp": "2026-06-03T14:24:05.426152", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:05.788456", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:06.144103", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:06.500669", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:06.855631", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:07.209447", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:07.568956", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:07.924762", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:08.284589", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:08.638623", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:08.995253", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:09.352595", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:09.709499", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:10.068533", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:10.423645", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:10.780089", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:11.137443", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:11.494545", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:11.850542", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:12.208781", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:12.565043", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:12.921696", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:13.276306", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:13.630577", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:13.988928", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:14.345240", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:14.703639", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:15.060048", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:15.411636", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:15.769019", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:16.125870", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:16.484762", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:16.840382", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:17.196487", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:17.555992", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:17.916107", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:18.272597", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:18.630198", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:24:18.989783", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:17.733999", "level": "INFO", "logger": "app", "message": "HTTP Request", "method": "GET", "url": "http://127.0.0.1:8000/", "status_code": 404, "duration_ms": 0.23}
+{"timestamp": "2026-06-03T14:25:19.480981", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:19.845742", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:20.199578", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:20.556284", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:20.915179", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:21.270920", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:21.627920", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:21.983292", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:22.343162", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:22.699350", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:23.055119", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:23.409106", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:23.766718", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:24.122732", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:24.479759", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:24.836944", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:25.193826", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:25.551265", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:25.907872", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:26.264519", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:26.621589", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:26.979346", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:27.335097", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:27.691292", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:28.049754", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:28.409865", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:28.765195", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:29.122973", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:29.478506", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:29.834042", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:30.191721", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
+{"timestamp": "2026-06-03T14:25:30.546934", "level": "INFO", "logger": "watchfiles.main", "message": "1 change detected"}
